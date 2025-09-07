@@ -14,7 +14,7 @@ MODEL_NAME = "llama-3.3-70b-versatile"    # Name of the Groq LLM model to be use
 # Create a Groq client, using either an environment variable or fallback key
 groq_client = Groq(api_key=os.getenv(
     "GROQ_API_KEY",
-    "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"
+    ""
 ))
 
 # Container for preloaded documents (filename + extracted text)
